@@ -1,0 +1,31 @@
+question,in_scope,expected_source
+What are the common symptoms of diabetes?,yes,diabetes
+What is the difference between type 1 and type 2 diabetes?,yes,diabetes
+How can type 2 diabetes be prevented?,yes,diabetes
+What complications can diabetes cause?,yes,diabetes
+What is hypertension?,yes,hypertension
+What are the risk factors for high blood pressure?,yes,hypertension
+How can high blood pressure be prevented?,yes,hypertension
+What are the complications of untreated hypertension?,yes,hypertension
+What is anaemia?,yes,anaemia
+What are the common causes of anaemia?,yes,anaemia
+What are the symptoms of anaemia?,yes,anaemia
+Who is most at risk of anaemia?,yes,anaemia
+How is dengue spread?,yes,dengue
+What are the symptoms of dengue?,yes,dengue
+How can dengue be prevented?,yes,dengue
+Is there a specific treatment for dengue?,yes,dengue
+How is tuberculosis spread?,yes,tuberculosis
+What are the symptoms of tuberculosis?,yes,tuberculosis
+Can tuberculosis be cured?,yes,tuberculosis
+What are the common types of mental disorders?,yes,mental
+What are the risk factors for mental disorders?,yes,mental
+How are mental disorders treated?,yes,mental
+Who won the last IPL season?,no,
+What is the capital of France?,no,
+How do I cook chicken biryani?,no,
+Which laptop is best for coding?,no,
+What is the price of gold today?,no,
+What is the treatment for breast cancer?,no,
+How is malaria transmitted?,no,
+What is the dose of paracetamol for a child?,no,
