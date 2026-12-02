@@ -5,7 +5,7 @@ If the answer is not in the documents, it says "I couldn't find this" instead of
 
 > General information only, not medical advice. Non-commercial portfolio project.
 
-**Live demo:** [add your link]  |  **Built by:** Divya Sri D
+**Live demo:** https://divyasridhanasekran-nalamai-health-rag-app-v3bmgu.streamlit.app  |  **Built by:** Divya Sri D
 
 ## How it works
 1. `rag.py` reads the PDFs in `docs/`, splits them into overlapping chunks (200 words, 40 overlap).
